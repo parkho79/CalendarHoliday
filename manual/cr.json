@@ -1,0 +1,1029 @@
+{
+  "_source": "코스타리카: 2020~2024 월요일 이동(Ley 9875 등)이 Nager와 달라 python holidays(public+optional)로. python holidays 0.83 CR(public+optional), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de las Culturas"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-24",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-25",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "10-17",
+      "name": "Día de las Culturas (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "10-16",
+      "name": "Día de las Culturas (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-29",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-30",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "10-15",
+      "name": "Día de las Culturas (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-18",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de las Culturas"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-09",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-10",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-27",
+      "name": "Anexión del Partido de Nicoya a Costa Rica (observado)"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-17",
+      "name": "Día de la Madre (observado)"
+    },
+    {
+      "date": "09-14",
+      "name": "Día de la Independencia (observado)"
+    },
+    {
+      "date": "11-30",
+      "name": "Día de la Abolición del Ejército (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-01",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-02",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-03",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "07-26",
+      "name": "Anexión del Partido de Nicoya a Costa Rica (observado)"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-05",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense (observado)"
+    },
+    {
+      "date": "09-13",
+      "name": "Día de la Independencia (observado)"
+    },
+    {
+      "date": "11-29",
+      "name": "Día de la Abolición del Ejército (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-14",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "09-04",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense (observado)"
+    },
+    {
+      "date": "09-19",
+      "name": "Día de la Independencia (observado)"
+    },
+    {
+      "date": "12-05",
+      "name": "Día de la Abolición del Ejército (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-06",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-07",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-10",
+      "name": "Día de Juan Santamaría (observado)"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-24",
+      "name": "Anexión del Partido de Nicoya a Costa Rica (observado)"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-14",
+      "name": "Día de la Madre (observado)"
+    },
+    {
+      "date": "09-03",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense (observado)"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-28",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-29",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Día de Juan Santamaría (observado)"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-29",
+      "name": "Anexión del Partido de Nicoya a Costa Rica (observado)"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-19",
+      "name": "Día de la Madre (observado)"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-17",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-29",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-30",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-18",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-10",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-11",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "04-14",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "04-06",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-07",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-22",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-23",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Día de Juan Santamaría"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "07-25",
+      "name": "Anexión del Partido de Nicoya a Costa Rica"
+    },
+    {
+      "date": "08-02",
+      "name": "Fiesta de Nuestra Señora de los Ángeles"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Madre"
+    },
+    {
+      "date": "08-31",
+      "name": "Día de la Persona Negra y la Cultura Afrocostarricense"
+    },
+    {
+      "date": "09-15",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "12-01",
+      "name": "Día de la Abolición del Ejército"
+    },
+    {
+      "date": "12-25",
+      "name": "Navidad"
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "_source": "베네수엘라: 성목요일·성금요일이 Nager에 없어 python holidays로. python holidays 0.83 VE(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-16",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-17",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-08",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-09",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-24",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-25",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-27",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-28",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-12",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-13",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-29",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-30",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-04",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "03-05",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-18",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "04-19",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-24",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-25",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-09",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-10",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-15",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-16",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-01",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-02",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-28",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "03-01",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-14",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-20",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-21",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-06",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-07",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-12",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-13",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-28",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-29",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-03",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "03-04",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-17",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-16",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-17",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-08",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-09",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-28",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-29",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-12",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-13",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-29",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-30",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-04",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "03-05",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-18",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "04-19",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-24",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-25",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-10",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-09",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-10",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-28",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "03-01",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-14",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-20",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-21",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "04-06",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-07",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "02-05",
+      "name": "Lunes de Carnaval"
+    },
+    {
+      "date": "02-06",
+      "name": "Martes de Carnaval"
+    },
+    {
+      "date": "03-22",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-23",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Declaración de la Independencia"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial del Trabajador"
+    },
+    {
+      "date": "06-24",
+      "name": "Batalla de Carabobo"
+    },
+    {
+      "date": "07-05",
+      "name": "Día de la Independencia"
+    },
+    {
+      "date": "07-24",
+      "name": "Natalicio de Simón Bolívar"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Resistencia Indígena"
+    },
+    {
+      "date": "12-24",
+      "name": "Nochebuena"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-31",
+      "name": "Fiesta de Fin de Año"
+    }
+  ]
+}

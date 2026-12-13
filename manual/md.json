@@ -1,0 +1,1209 @@
+{
+  "_source": "몰도바: Nager에 지역·기념일이 섞이고 정교회 부활절·6/1 등이 없어 python holidays로. python holidays 0.83 MD(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-12",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-13",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-20",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "05-01",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-02",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-09",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-16",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-17",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-24",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-08",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-09",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-16",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-28",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-29",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-06",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-19",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-20",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-27",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-02",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-03",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "05-10",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-24",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-25",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-02",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-16",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-17",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-24",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-05",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-06",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "05-13",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-20",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-21",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-28",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-12",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-13",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-20",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-02",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-03",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "05-10",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-16",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-17",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-24",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-08",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-09",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-16",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-28",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-29",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-06",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-13",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-14",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-21",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-02",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-03",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "05-10",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-24",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-25",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-02",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-09",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-10",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-17",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Anul Nou"
+    },
+    {
+      "date": "01-07",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "01-08",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil vechi)"
+    },
+    {
+      "date": "03-08",
+      "name": "Ziua internatională a femeii"
+    },
+    {
+      "date": "04-29",
+      "name": "Paștele"
+    },
+    {
+      "date": "04-30",
+      "name": "Paștele"
+    },
+    {
+      "date": "05-01",
+      "name": "Ziua internaţională a solidarităţii oamenilor muncii"
+    },
+    {
+      "date": "05-07",
+      "name": "Paștele blajinilor"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Europei"
+    },
+    {
+      "date": "05-09",
+      "name": "Ziua Victoriei și a comemorării eroilor căzuţi pentru Independenţa Patriei"
+    },
+    {
+      "date": "06-01",
+      "name": "Ziua Ocrotirii Copilului"
+    },
+    {
+      "date": "08-27",
+      "name": "Ziua independenţei Republicii Moldova"
+    },
+    {
+      "date": "08-31",
+      "name": "Limba noastră"
+    },
+    {
+      "date": "12-25",
+      "name": "Nașterea lui Iisus Hristos (Crăciunul pe stil nou)"
+    }
+  ]
+}
