@@ -1,0 +1,1125 @@
+{
+  "_source": "Nager 미지원. python holidays 0.83 PW(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "03-16",
+      "name": "Youth Day (observed)"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-07",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-23",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-26",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "07-08",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-05",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "07-10",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "09-04",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Senior Citizens Day (observed)"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-03",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-22",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Senior Citizens Day (observed)"
+    },
+    {
+      "date": "05-31",
+      "name": "President's Day (observed)"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-02",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-22",
+      "name": "Family Day"
+    },
+    {
+      "date": "11-28",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "03-16",
+      "name": "Youth Day (observed)"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-07",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-23",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-03",
+      "name": "National Day of Democracy"
+    },
+    {
+      "date": "11-26",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-27",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-06",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "10-25",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "11-25",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-24",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Day (observed)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-08",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-05",
+      "name": "Labor Day"
+    },
+    {
+      "date": "09-30",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-25",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "07-10",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "09-04",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-02",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Senior Citizens Day (observed)"
+    },
+    {
+      "date": "05-31",
+      "name": "President's Day (observed)"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-02",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-22",
+      "name": "Family Day"
+    },
+    {
+      "date": "11-28",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-14",
+      "name": "Youth Day (observed)"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "06-02",
+      "name": "President's Day (observed)"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-01",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-27",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-28",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "03-16",
+      "name": "Youth Day (observed)"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-07",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-23",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-26",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-27",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-06",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "10-25",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "11-25",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-24",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Day (observed)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "07-10",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "09-04",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-02",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Senior Citizens Day (observed)"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-03",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-22",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Senior Citizens Day (observed)"
+    },
+    {
+      "date": "05-31",
+      "name": "President's Day (observed)"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-02",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-22",
+      "name": "Family Day"
+    },
+    {
+      "date": "11-28",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-14",
+      "name": "Youth Day (observed)"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "06-02",
+      "name": "President's Day (observed)"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-01",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-27",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-28",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-06",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "10-25",
+      "name": "United Nations Day (observed)"
+    },
+    {
+      "date": "11-25",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-24",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Day (observed)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-08",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-05",
+      "name": "Labor Day"
+    },
+    {
+      "date": "09-30",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-25",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "07-10",
+      "name": "Constitution Day (observed)"
+    },
+    {
+      "date": "09-04",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-02",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-24",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-15",
+      "name": "Youth Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Senior Citizens Day (observed)"
+    },
+    {
+      "date": "05-05",
+      "name": "Senior Citizens Day"
+    },
+    {
+      "date": "06-01",
+      "name": "President's Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "09-03",
+      "name": "Labor Day"
+    },
+    {
+      "date": "10-01",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-24",
+      "name": "United Nations Day"
+    },
+    {
+      "date": "11-22",
+      "name": "Thanksgiving Day"
+    },
+    {
+      "date": "11-23",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

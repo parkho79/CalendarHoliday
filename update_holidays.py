@@ -22,9 +22,9 @@
 API 키는 코드에 넣지 않고 GOOGLE_API_KEY 환경변수 또는 .google_api_key 파일(git 추적 제외)에서
 읽는다.
 
-사용법: `python3 update_holidays.py` (인자 없음, 158개국 전체 — 더블클릭 런처도 이 방식)
+사용법: `python3 update_holidays.py` (인자 없음, 212개국 전체 — 더블클릭 런처도 이 방식)
         `python3 update_holidays.py kr pe` (국가 코드를 인자로 주면 그 나라들만 처리 — 정정
-        하나 검증하려고 매번 158개국을 다 돌릴 필요 없게)
+        하나 검증하려고 매번 212개국을 다 돌릴 필요 없게)
 """
 import json
 import os
@@ -133,7 +133,9 @@ MANUAL_COUNTRIES = {'in', 'eg', 'ph', 'uy',
                     # 2026-12-14 5차(지난해 이슬람 명절 추정값이 많은 나라)
                     'ma', 'dz', 'tn', 'jo', 'kw', 'bh', 'om', 'gh', 'ug', 'et', 'cm', 'sn', 'bn', 'mv', 'kg', 'sd', 'ye',
                     # 2026-12-14 6차
-                    'fj', 'mu', 'sr', 'gy', 'bi', 'cf', 'gw', 'tg', 'tl', 'bf', 'bj', 'dj', 'er', 'gm', 'gn', 'km', 'ml', 'mr', 'ne', 'sl', 'so', 'ss', 'td', 'ga'}
+                    'fj', 'mu', 'sr', 'gy', 'bi', 'cf', 'gw', 'tg', 'tl', 'bf', 'bj', 'dj', 'er', 'gm', 'gn', 'km', 'ml', 'mr', 'ne', 'sl', 'so', 'ss', 'td', 'ga',
+                    # 2026-12-14 7차(작은 나라·해외 영토)
+                    'ad', 'ag', 'bb', 'bt', 'bz', 'cd', 'cg', 'cv', 'dm', 'fm', 'gd', 'gq', 'ki', 'kn', 'lc', 'li', 'lr', 'ls', 'mc', 'mh', 'mw', 'nr', 'pg', 'pw', 'sb', 'sc', 'sm', 'st', 'sz', 'to', 'tv', 'va', 'vc', 'vu', 'ws', 'pr', 're', 'gp', 'mq', 'gf', 'yt', 'nc', 'pf', 'gu', 'vi', 'aw', 'cw', 'im', 'je', 'gg', 'gi', 'fo', 'bm', 'ky'}
 MANUAL_DIR = SCRIPT_DIR / 'manual'
 
 
@@ -444,8 +446,8 @@ def build_google_holidays(calendar_id, api_key):
 
 
 def main():
-    # 인자 없이 실행(더블클릭 런처 포함)하면 기존대로 158개국 전체. 국가 코드를 인자로 주면
-    # 그 나라들만 처리 — 수정 하나 검증하려고 158개국 API를 매번 전부 호출할 필요 없게.
+    # 인자 없이 실행(더블클릭 런처 포함)하면 기존대로 212개국 전체. 국가 코드를 인자로 주면
+    # 그 나라들만 처리 — 수정 하나 검증하려고 212개국 API를 매번 전부 호출할 필요 없게.
     # 예: python3 update_holidays.py kr pe
     requested = {code.lower() for code in sys.argv[1:]}
     if requested:

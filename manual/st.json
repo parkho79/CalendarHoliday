@@ -1,0 +1,949 @@
+{
+  "_source": "Nager 미지원. python holidays 0.83 ST(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-03",
+      "name": "Dia do Rei Amador (observado)"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "07-13",
+      "name": "Dia da Independência (observado)"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-07",
+      "name": "Dia das Forças Armadas (observado)"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "04-30",
+      "name": "Dia do Trabalhador (observado)"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-24",
+      "name": "Natal (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Ano Novo (observado)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "05-02",
+      "name": "Dia do Trabalhador (observado)"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Natal (observado)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-02",
+      "name": "Ano Novo (observado)"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-29",
+      "name": "Dia da Reforma Agrária (observado)"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-02",
+      "name": "Dia dos Mártires (observado)"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-20",
+      "name": "Dia de São Tomé (observado)"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-03",
+      "name": "Dia do Rei Amador (observado)"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-11",
+      "name": "Dia da Independência (observado)"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-05",
+      "name": "Dia das Forças Armadas (observado)"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-22",
+      "name": "Dia de São Tomé (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "01-05",
+      "name": "Dia do Rei Amador (observado)"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "07-13",
+      "name": "Dia da Independência (observado)"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-07",
+      "name": "Dia das Forças Armadas (observado)"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "04-30",
+      "name": "Dia do Trabalhador (observado)"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-24",
+      "name": "Natal (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Ano Novo (observado)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-29",
+      "name": "Dia da Reforma Agrária (observado)"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-02",
+      "name": "Dia dos Mártires (observado)"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "10-01",
+      "name": "Dia da Reforma Agrária (observado)"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "02-04",
+      "name": "Dia dos Mártires (observado)"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-20",
+      "name": "Dia de São Tomé (observado)"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-03",
+      "name": "Dia do Rei Amador (observado)"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-11",
+      "name": "Dia da Independência (observado)"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-05",
+      "name": "Dia das Forças Armadas (observado)"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-22",
+      "name": "Dia de São Tomé (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "01-05",
+      "name": "Dia do Rei Amador (observado)"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "04-30",
+      "name": "Dia do Trabalhador (observado)"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-24",
+      "name": "Natal (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Ano Novo (observado)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "05-02",
+      "name": "Dia do Trabalhador (observado)"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Natal (observado)"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-02",
+      "name": "Ano Novo (observado)"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-29",
+      "name": "Dia da Reforma Agrária (observado)"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Ano Novo"
+    },
+    {
+      "date": "01-04",
+      "name": "Dia do Rei Amador"
+    },
+    {
+      "date": "02-02",
+      "name": "Dia dos Mártires (observado)"
+    },
+    {
+      "date": "02-03",
+      "name": "Dia dos Mártires"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia do Trabalhador"
+    },
+    {
+      "date": "07-12",
+      "name": "Dia da Independência"
+    },
+    {
+      "date": "09-06",
+      "name": "Dia das Forças Armadas"
+    },
+    {
+      "date": "09-30",
+      "name": "Dia da Reforma Agrária"
+    },
+    {
+      "date": "10-01",
+      "name": "Dia da Reforma Agrária (observado)"
+    },
+    {
+      "date": "12-21",
+      "name": "Dia de São Tomé"
+    },
+    {
+      "date": "12-25",
+      "name": "Natal"
+    }
+  ]
+}

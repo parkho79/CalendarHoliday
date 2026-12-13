@@ -1,0 +1,969 @@
+{
+  "_source": "Nager 미지원. python holidays 0.83 IM(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-04",
+      "name": "May Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-05",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-06",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-25",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-28",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-02",
+      "name": "May Day"
+    },
+    {
+      "date": "05-30",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-03",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-29",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "May Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-02",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-28",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-30",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-07",
+      "name": "May Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-01",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-27",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-19",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-06",
+      "name": "May Day"
+    },
+    {
+      "date": "05-27",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-07",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-10",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-13",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-08",
+      "name": "May Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-05",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-06",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-02",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-05",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-03",
+      "name": "May Day"
+    },
+    {
+      "date": "05-31",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-04",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-30",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-03",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "04-15",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-02",
+      "name": "May Day"
+    },
+    {
+      "date": "06-02",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-03",
+      "name": "Platinum Jubilee of Elizabeth II"
+    },
+    {
+      "date": "06-03",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-29",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "09-19",
+      "name": "State Funeral of Queen Elizabeth II"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "04-07",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "May Day"
+    },
+    {
+      "date": "05-08",
+      "name": "Coronation of Charles III"
+    },
+    {
+      "date": "05-29",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-02",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-28",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-29",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-01",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-06",
+      "name": "May Day"
+    },
+    {
+      "date": "05-27",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-07",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-21",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-05",
+      "name": "May Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-06",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-07",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-25",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-04",
+      "name": "May Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-05",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-06",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-03",
+      "name": "May Day"
+    },
+    {
+      "date": "05-31",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-04",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-30",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-03",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "May Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-02",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-28",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-30",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-07",
+      "name": "May Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-01",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-27",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-19",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-06",
+      "name": "May Day"
+    },
+    {
+      "date": "05-27",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-07",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-11",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-14",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-05",
+      "name": "May Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-06",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-07",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-25",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-03",
+      "name": "May Day"
+    },
+    {
+      "date": "05-31",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-04",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-30",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Christmas Day (observed)"
+    },
+    {
+      "date": "12-28",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-03",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "04-15",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-02",
+      "name": "May Day"
+    },
+    {
+      "date": "05-30",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-03",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-29",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Christmas Day (observed)"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "04-07",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "May Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-02",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-28",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-23",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-26",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-07",
+      "name": "May Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Spring Bank Holiday"
+    },
+    {
+      "date": "06-01",
+      "name": "TT Bank Holiday"
+    },
+    {
+      "date": "07-05",
+      "name": "Tynwald Day"
+    },
+    {
+      "date": "08-27",
+      "name": "Late Summer Bank Holiday"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}

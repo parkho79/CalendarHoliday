@@ -1,0 +1,1325 @@
+{
+  "_source": "Nager 미지원. python holidays 0.83 GQ(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-04",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "08-17",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-24",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-25",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-02",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "05-26",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-06",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-26",
+      "name": "Día de Navidad (observado)"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-02",
+      "name": "Año Nuevo (observado)"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-15",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-29",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-30",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "05-31",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-10",
+      "name": "Festividad de la Inmaculada Concepción de María (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-18",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-20",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-05",
+      "name": "Día de las Fuerzas Armadas (observado)"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "10-14",
+      "name": "Día de la Independencia Nacional (observado)"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-09",
+      "name": "Festividad de la Inmaculada Concepción de María (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-09",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-10",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-11",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "08-17",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-01",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-02",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-03",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-03",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-07",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "08-16",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-27",
+      "name": "Día de Navidad (observado)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-03",
+      "name": "Año Nuevo (observado)"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-14",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-02",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-06",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "06-16",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-26",
+      "name": "Día de Navidad (observado)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-02",
+      "name": "Año Nuevo (observado)"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-06",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-07",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-08",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-23",
+      "name": "Victoria de la AFCON contra Costa de Marfil"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-28",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-29",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "05-30",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-05",
+      "name": "Día de las Fuerzas Armadas (observado)"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "10-14",
+      "name": "Día de la Independencia Nacional (observado)"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-09",
+      "name": "Festividad de la Inmaculada Concepción de María (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-17",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-18",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-19",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-04",
+      "name": "Día de las Fuerzas Armadas (observado)"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "10-13",
+      "name": "Día de la Independencia Nacional (observado)"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-02",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-03",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-04",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "08-17",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-03",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "05-27",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-07",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "08-16",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-27",
+      "name": "Día de Navidad (observado)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-03",
+      "name": "Año Nuevo (observado)"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-13",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-14",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-15",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-29",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-30",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "05-31",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-10",
+      "name": "Festividad de la Inmaculada Concepción de María (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-18",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-19",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-20",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-05",
+      "name": "Día de las Fuerzas Armadas (observado)"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "10-14",
+      "name": "Día de la Independencia Nacional (observado)"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-09",
+      "name": "Festividad de la Inmaculada Concepción de María (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-10",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-11",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-12",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-04",
+      "name": "Día de las Fuerzas Armadas (observado)"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "10-13",
+      "name": "Día de la Independencia Nacional (observado)"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-25",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-26",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-03",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "05-27",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-07",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "08-16",
+      "name": "Día de la Constitución (observado)"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-27",
+      "name": "Día de Navidad (observado)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-03",
+      "name": "Año Nuevo (observado)"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-14",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-15",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-02",
+      "name": "Día Internacional del Trabajo (observado)"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-06",
+      "name": "Natalicio de Su Excelencia el Presidente de la República (observado)"
+    },
+    {
+      "date": "06-16",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    },
+    {
+      "date": "12-26",
+      "name": "Día de Navidad (observado)"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "01-02",
+      "name": "Año Nuevo (observado)"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "04-06",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "04-07",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "06-08",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Año Nuevo"
+    },
+    {
+      "date": "03-08",
+      "name": "Día Internacional de la Mujer"
+    },
+    {
+      "date": "03-22",
+      "name": "Jueves Santo"
+    },
+    {
+      "date": "03-23",
+      "name": "Viernes Santo"
+    },
+    {
+      "date": "05-01",
+      "name": "Día Internacional del Trabajo"
+    },
+    {
+      "date": "05-24",
+      "name": "Corpus Christi"
+    },
+    {
+      "date": "05-25",
+      "name": "Día de la liberación Africana"
+    },
+    {
+      "date": "06-05",
+      "name": "Natalicio de Su Excelencia el Presidente de la República"
+    },
+    {
+      "date": "08-03",
+      "name": "Día de las Fuerzas Armadas"
+    },
+    {
+      "date": "08-15",
+      "name": "Día de la Constitución"
+    },
+    {
+      "date": "10-12",
+      "name": "Día de la Independencia Nacional"
+    },
+    {
+      "date": "12-08",
+      "name": "Festividad de la Inmaculada Concepción de María"
+    },
+    {
+      "date": "12-10",
+      "name": "Festividad de la Inmaculada Concepción de María (observado)"
+    },
+    {
+      "date": "12-25",
+      "name": "Día de Navidad"
+    }
+  ]
+}

@@ -11,7 +11,7 @@ MyCalendar 앱(안드로이드 캘린더 앱)이 표시하는 공휴일 데이�
   두 경로로 받습니다.
   1. **빌드 시점 번들**: MyCalendar 저장소의 `sync_holidays_from_calendarholiday.py`가 여기
      결과물을 복사해서 `app/src/main/assets/holidays/`에 커밋 — APK에 포함되어 오프라인
-     최초 실행에도 즉시 표시됨(158개국 합쳐도 gzip 기준 약 24KB).
+     최초 실행에도 즉시 표시됨(212개국 합쳐 gzip 기준 약 170KB, 압축 전 약 4MB).
   2. **런타임 갱신**: 앱의 `HolidayListInstaller`가 `raw.githubusercontent.com/parkho79/
      CalendarHoliday/main/holiday_list_{code}.json`을 ETag 조건부 GET으로 주기적으로 확인해서,
      앱 업데이트 없이도 이미 설치된 사용자에게 최신 데이터를 반영합니다.
@@ -24,11 +24,11 @@ MyCalendar 앱(안드로이드 캘린더 앱)이 표시하는 공휴일 데이�
 
 `generate_holidays.command`(Mac) 또는 `generate_holidays.bat`(Windows)를 더블클릭하면
 python3/`requests` 설치를 확인한 뒤 `update_holidays.py`를 실행하고, 끝나면 **OK/NOK**를
-표시하고 아무 키나 누르면 창이 닫힙니다(158개국 전체).
+표시하고 아무 키나 누르면 창이 닫힙니다(212개국 전체).
 
 터미널에서 직접 `python3 update_holidays.py`를 실행할 때는 국가 코드를 인자로 줘서 그
 나라들만 처리할 수 있습니다(예: `python3 update_holidays.py kr pe`) — 정정 하나 검증하려고
-매번 158개국 API를 전부 호출할 필요 없게. 인자 없이 실행하면 기존대로 전체를 처리합니다.
+매번 212개국 API를 전부 호출할 필요 없게. 인자 없이 실행하면 기존대로 전체를 처리합니다.
 
 내부적으로:
 
@@ -38,7 +38,7 @@ python3/`requests` 설치를 확인한 뒤 `update_holidays.py`를 실행하고,
   분류해둔 경우가 있음을 2026-09-12에 38개국 전수 확인으로 발견함(영국 New Year's Day, 호주
   Anzac Day) — 이런 것과 Nager 원본에 아예 없는 항목(중국 청명절)은 `holiday_corrections.json`
   으로 보정한다.
-- **수기 원본(`manual/{code}.json`)** 97개국(`in`, `eg`, `ph`, `uy` + 2026-12-14 6차 `fj`·`mu`·`sr`·`gy`·`bi`·`cf`·`gw`·`tg`·`tl`·`bf`·`bj`·`dj`·`er`·`gm`·`gn`·`km`·`ml`·`mr`·`ne`·`sl`·`so`·`ss`·`td`·`ga` + 5차 `ma`·`dz`·`tn`·`jo`·`kw`·`bh`·`om`·`gh`·`ug`·`et`·`cm`·`sn`·`bn`·`mv`·`kg`·`sd`·`ye` + 4차 `tt`·`np`·`mm`·`tz`·`tj`·`tm`·`rw`·`lb`·`iq`·`ly`·`af`·`ps` + 3차 `by`·`mn`·`kh`·`la`·`mo`·`cu`·`jm`·`ht`·`ao`·`mz`·`zw`·`zm`·`na`·`bw`·`bs`·`mg`·`ci` + `ec`·`bo`·`py`·`ve`·`cr`·`pa`·`gt`·`do`·`hn`·`md`·`am`·`rs`·`me`·`pk`·`ng`·`kz`·`uz`·`az`·`al`·`ba`·`mk`·`ke`·`qa` — 2026-12-14 추가분 93개국은 Nager가 크게 틀려 `make_manual_from_pyholidays.py`로 python holidays에서 생성, python holidays 새 버전이 나오면 다시 생성해 diff를 본다): 정부 공식 목록을 사람이 옮겨 적은
+- **수기 원본(`manual/{code}.json`)** 151개국(`in`, `eg`, `ph`, `uy` + 2026-12-14 7차 작은 나라·해외 영토 54개 + 6차 `fj`·`mu`·`sr`·`gy`·`bi`·`cf`·`gw`·`tg`·`tl`·`bf`·`bj`·`dj`·`er`·`gm`·`gn`·`km`·`ml`·`mr`·`ne`·`sl`·`so`·`ss`·`td`·`ga` + 5차 `ma`·`dz`·`tn`·`jo`·`kw`·`bh`·`om`·`gh`·`ug`·`et`·`cm`·`sn`·`bn`·`mv`·`kg`·`sd`·`ye` + 4차 `tt`·`np`·`mm`·`tz`·`tj`·`tm`·`rw`·`lb`·`iq`·`ly`·`af`·`ps` + 3차 `by`·`mn`·`kh`·`la`·`mo`·`cu`·`jm`·`ht`·`ao`·`mz`·`zw`·`zm`·`na`·`bw`·`bs`·`mg`·`ci` + `ec`·`bo`·`py`·`ve`·`cr`·`pa`·`gt`·`do`·`hn`·`md`·`am`·`rs`·`me`·`pk`·`ng`·`kz`·`uz`·`az`·`al`·`ba`·`mk`·`ke`·`qa` — 2026-12-14 추가분 147개국은 Nager가 크게 틀려 `make_manual_from_pyholidays.py`로 python holidays에서 생성, python holidays 새 버전이 나오면 다시 생성해 diff를 본다): 정부 공식 목록을 사람이 옮겨 적은
   파일이 소스입니다. 두 소스가 실제 쉬는 날과 크게 어긋나 정정 규칙이 원본보다 많아질 나라에 씁니다
   (인도: 매년 DoPT 고시, 이집트: 총리령 이동·이드 연장, 필리핀: 매년 대통령 포고, 우루과이: 월요일 이동 법).
   각 파일 `_source`에 근거가 있고, `"estimated": true`는 정부 발표 전 값입니다(생성 결과에는 안 들어감).
@@ -90,6 +90,7 @@ MyCalendar 저장소에서 `python3 sync_holidays_from_calendarholiday.py`를 �
 - **2026-12-14: 4차 확장 12개국(이슬람 명절 국가 tt·np·mm·tz·tj·tm·rw·lb·iq·ly·af·ps).** 지난해 추정값은 Google 공휴일 캘린더와 명절 묶음 단위로 대조해 FIXES(tz·af·lb·iq 2026), Google에 없는 mm 2015~2019·rw 2015~2017 이드 알아드하는 python 값. ir·sy는 Google Play 미제공국이라 넣지 않음.
 - **2026-12-14: 5차 확장 17개국(지난해 이슬람 명절 추정값이 많은 나라).** 2021~2026은 Google 공휴일 캘린더와 명절 묶음 겹침으로 자동 고침(`pyholidays_google_fixes.json`), 2015~2020 이슬람 명절은 확인 소스가 없어 python 추정값 그대로(`manual/` estimated, `CONFIRMED_FROM`).
 - **2026-12-14: 6차 확장 24개국(이슬람 명절이 있는 아프리카·남미·오세아니아 나라).** 5차와 같은 방식(2021~2026 Google 자동 고침, 2015~2020 추정값). python holidays가 fj는 2016년부터, gw는 2023년부터만 지원해 그 앞해는 비어 있음.
+- **2026-12-14: 7차 확장 54개(작은 나라·인구 많은 해외 영토: ad·ag·bb·bt·bz·cd·cg·cv·dm·fm·gd·gq·ki·kn·lc·li·lr·ls·mc·mh·mw·nr·pg·pw·sb·sc·sm·st·sz·to·tv·va·vc·vu·ws·pr·re·gp·mq·gf·yt·nc·pf·gu·vi·aw·cw·im·je·gg·gi·fo·bm·ky).** 이슬람 명절이 없어 python holidays 원본 그대로. kp·ir·sy는 Google Play 미제공국, bd(이드 없음)·lk(2026 데이터 없음)는 소스 문제로 보류.
 - **같은 범위의 전수조사를 다시 요청받으면 "이미 했다(날짜·범위)"고 먼저 알리고 다시 할지 묻는다.** 지난 해는 바뀌지 않는다.
 
 ### 해마다 할 일

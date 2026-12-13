@@ -1,0 +1,1201 @@
+{
+  "_source": "Nager 미지원. python holidays 0.83 BZ(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-09",
+      "name": "National Heroes and Benefactors Day"
+    },
+    {
+      "date": "04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-04",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Commonwealth Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-12",
+      "name": "Pan American Day"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-07",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "03-25",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-26",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "03-28",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-02",
+      "name": "Labour Day (observed)"
+    },
+    {
+      "date": "05-23",
+      "name": "Commonwealth Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-10",
+      "name": "Pan American Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-06",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-15",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-22",
+      "name": "Commonwealth Day (observed)"
+    },
+    {
+      "date": "09-11",
+      "name": "Saint George's Caye Day (observed)"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-09",
+      "name": "Pan American Day (observed)"
+    },
+    {
+      "date": "11-20",
+      "name": "Garifuna Settlement Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-12",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "03-30",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-31",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-21",
+      "name": "Commonwealth Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-15",
+      "name": "Pan American Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-09",
+      "name": "National Heroes and Benefactors Day"
+    },
+    {
+      "date": "04-19",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-20",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-27",
+      "name": "Commonwealth Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-12",
+      "name": "Pan American Day"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-09",
+      "name": "National Heroes and Benefactors Day"
+    },
+    {
+      "date": "04-10",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-11",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-13",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Commonwealth Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-12",
+      "name": "Pan American Day"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-08",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-02",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-03",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-05",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-24",
+      "name": "Commonwealth Day"
+    },
+    {
+      "date": "08-02",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-11",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-07",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-15",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-16",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-02",
+      "name": "Labour Day (observed)"
+    },
+    {
+      "date": "08-01",
+      "name": "Emancipation Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-10",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "01-16",
+      "name": "George Price Day (observed)"
+    },
+    {
+      "date": "03-06",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-07",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-08",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-31",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-11",
+      "name": "Saint George's Caye Day (observed)"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-09",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-20",
+      "name": "Garifuna Settlement Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-09",
+      "name": "National Heroes and Benefactors Day"
+    },
+    {
+      "date": "03-29",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-30",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-01",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-29",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-12",
+      "name": "Indigenous Peoples' Resistance Day"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-10",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-19",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-21",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "08-04",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-22",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-13",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-09",
+      "name": "National Heroes and Benefactors Day"
+    },
+    {
+      "date": "04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-04",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "08-01",
+      "name": "Emancipation Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-12",
+      "name": "Indigenous Peoples' Resistance Day"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-08",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-27",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "08-02",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-11",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-06",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-15",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-31",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-11",
+      "name": "Saint George's Caye Day (observed)"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-09",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-20",
+      "name": "Garifuna Settlement Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-12",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "03-30",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-31",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-30",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-15",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-09",
+      "name": "National Heroes and Benefactors Day"
+    },
+    {
+      "date": "04-19",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-20",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-29",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-12",
+      "name": "Indigenous Peoples' Resistance Day"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-10",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-11",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-12",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-14",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "08-04",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-22",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "10-13",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-08",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-27",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "08-02",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-11",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Boxing Day (observed)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-07",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-15",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-16",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-02",
+      "name": "Labour Day (observed)"
+    },
+    {
+      "date": "08-01",
+      "name": "Emancipation Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-10",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "01-16",
+      "name": "George Price Day (observed)"
+    },
+    {
+      "date": "03-06",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "04-07",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-08",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-31",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-11",
+      "name": "Saint George's Caye Day (observed)"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-09",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-20",
+      "name": "Garifuna Settlement Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-15",
+      "name": "George Price Day"
+    },
+    {
+      "date": "03-12",
+      "name": "National Heroes and Benefactors Day (observed)"
+    },
+    {
+      "date": "03-23",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-24",
+      "name": "Holy Saturday"
+    },
+    {
+      "date": "03-26",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "07-30",
+      "name": "Emancipation Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Saint George's Caye Day"
+    },
+    {
+      "date": "09-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "10-15",
+      "name": "Indigenous Peoples' Resistance Day (observed)"
+    },
+    {
+      "date": "11-19",
+      "name": "Garifuna Settlement Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Boxing Day"
+    }
+  ]
+}
