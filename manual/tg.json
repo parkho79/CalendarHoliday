@@ -1,0 +1,1175 @@
+{
+  "_source": "토고: Nager 미지원. 2015~2020 이슬람 명절 일부는 미확인 추정값. python holidays 0.83 TG(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-06",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-14",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-25",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-18",
+      "name": "Ramadan"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "07-18",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "09-24",
+      "name": "Tabaski"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "03-28",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-05",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-16",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-06",
+      "name": "Ramadan"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "07-07",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "09-13",
+      "name": "Tabaski"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-25",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-27",
+      "name": "Ramadan"
+    },
+    {
+      "date": "06-05",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "06-26",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "09-02",
+      "name": "Tabaski"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-02",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-10",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-17",
+      "name": "Ramadan"
+    },
+    {
+      "date": "05-21",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-15",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "08-22",
+      "name": "Tabaski"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-22",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-06",
+      "name": "Ramadan"
+    },
+    {
+      "date": "05-30",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-05",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "06-10",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-11",
+      "name": "Tabaski"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-13",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-24",
+      "name": "Ramadan"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-21",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-24",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "06-01",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "07-31",
+      "name": "Tabaski"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-05",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-13",
+      "name": "Ramadan"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-13",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-13",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "05-24",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "07-20",
+      "name": "Tabaski"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "04-02",
+      "name": "Ramadan"
+    },
+    {
+      "date": "04-18",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-02",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "05-26",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-06",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "07-09",
+      "name": "Tabaski"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "03-23",
+      "name": "Ramadan"
+    },
+    {
+      "date": "04-10",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-21",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-18",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-29",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "06-28",
+      "name": "Tabaski"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "03-11",
+      "name": "Ramadan"
+    },
+    {
+      "date": "04-01",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-10",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-09",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-20",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-16",
+      "name": "Tabaski"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "03-01",
+      "name": "Ramadan"
+    },
+    {
+      "date": "03-30",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "04-21",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-29",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-07",
+      "name": "Tabaski"
+    },
+    {
+      "date": "06-09",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-18",
+      "name": "Ramadan"
+    },
+    {
+      "date": "03-20",
+      "name": "l'Aïd El-Fitr"
+    },
+    {
+      "date": "04-06",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-14",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-25",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "05-27",
+      "name": "Tabaski"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-08",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "03-09",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "03-29",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-06",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-16",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "05-17",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-28",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "02-26",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-05",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "05-25",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-05",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-16",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "02-14",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-02",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-24",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-10",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-21",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-05",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "02-04",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-13",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "04-22",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-30",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-10",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    },
+    {
+      "date": "12-26",
+      "name": "Ramadan",
+      "estimated": true
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-24",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-02",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "04-14",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-22",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-02",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-15",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-14",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "03-22",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "03-29",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-06",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-17",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-04",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-02",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "03-11",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "04-18",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-26",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "06-06",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "11-23",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "12-23",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "03-01",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "04-10",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-18",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-29",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "11-12",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "12-12",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-18",
+      "name": "Tabaski",
+      "estimated": true
+    },
+    {
+      "date": "03-26",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "04-27",
+      "name": "Fête de l'indépendance"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête du travail"
+    },
+    {
+      "date": "05-03",
+      "name": "Fête de l'Ascension"
+    },
+    {
+      "date": "05-14",
+      "name": "Lundi de Pentecôte"
+    },
+    {
+      "date": "06-21",
+      "name": "Fête des Martyrs"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "11-01",
+      "name": "Ramadan",
+      "estimated": true
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint",
+      "estimated": true
+    },
+    {
+      "date": "12-01",
+      "name": "l'Aïd El-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ]
+}

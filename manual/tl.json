@@ -1,0 +1,1532 @@
+{
+  "_source": "동티모르: Nager 미지원. 2015~2020 이슬람 명절 일부는 미확인 추정값. python holidays 0.83 TL(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "04-03",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-04",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "07-17",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "09-24",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia dos Heróis Nacionais"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-25",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-26",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "07-07",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "09-18",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia dos Heróis Nacionais"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-14",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-15",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "06-26",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "09-01",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-30",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-31",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "06-15",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "08-21",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-19",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-06",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "06-20",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-11",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-10",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-24",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "06-11",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "07-31",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-02",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-13",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-03",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "07-19",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-15",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-02",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-16",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "07-09",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-07",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "04-22",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-08",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "06-29",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-29",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "04-10",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-30",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "06-17",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-31",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "04-18",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-06",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "06-19",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-20",
+      "name": "Idul Fitri"
+    },
+    {
+      "date": "04-03",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-27",
+      "name": "Idul Adha"
+    },
+    {
+      "date": "06-04",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-09",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-26",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-16",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-27",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "02-26",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-14",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-05",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-15",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "02-14",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-30",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "04-24",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-31",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "02-04",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-13",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-19",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-20",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "01-24",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-02",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-11",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-12",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "01-14",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-22",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-26",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-27",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "01-02",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-11",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-15",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-16",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-23",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "03-01",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "04-07",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "06-08",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-12",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Dia de Ano Novo"
+    },
+    {
+      "date": "02-18",
+      "name": "Idul Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-03",
+      "name": "Dia dos Veteranos"
+    },
+    {
+      "date": "03-23",
+      "name": "Sexta-Feira Santa"
+    },
+    {
+      "date": "05-01",
+      "name": "Dia Mundial do Trabalhador"
+    },
+    {
+      "date": "05-20",
+      "name": "Dia da Restauração da Independência"
+    },
+    {
+      "date": "05-24",
+      "name": "Festa do Corpo de Deus"
+    },
+    {
+      "date": "08-30",
+      "name": "Dia da Consulta Popular"
+    },
+    {
+      "date": "11-01",
+      "name": "Dia de Todos os Santos"
+    },
+    {
+      "date": "11-02",
+      "name": "Dia de Todos os Fiéis Defuntos"
+    },
+    {
+      "date": "11-03",
+      "name": "Dia Nacional da Mulher"
+    },
+    {
+      "date": "11-12",
+      "name": "Dia Nacional da Juventude"
+    },
+    {
+      "date": "11-28",
+      "name": "Dia da Proclamação da Independência"
+    },
+    {
+      "date": "12-01",
+      "name": "Idul Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-07",
+      "name": "Dia da Memória"
+    },
+    {
+      "date": "12-08",
+      "name": "Dia de Nossa Senhora da Imaculada Conceição, padroeira de Timor-Leste"
+    },
+    {
+      "date": "12-25",
+      "name": "Dia de Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Dia dos Heróis Nacionais"
+    }
+  ]
+}

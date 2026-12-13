@@ -1,0 +1,1160 @@
+{
+  "_source": "가봉: Nager 미지원. 2015~2020 이슬람 명절 일부는 미확인 추정값. python holidays 0.83 GA(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-14",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "07-18",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "09-24",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-28",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-16",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "07-07",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "09-13",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-05",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "06-26",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "09-02",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-10",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-21",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "06-15",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "08-22",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-30",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-04",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "06-10",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-11",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-13",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-21",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-24",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "06-01",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "07-31",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-05",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-13",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-13",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "05-24",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "07-20",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-02",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "05-26",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-06",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "07-09",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-21",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-18",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "06-28",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "04-01",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-10",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-20",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "06-16",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-30",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-21",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-06",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "06-09",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-20",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-14",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "05-27",
+      "name": "Eid al-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-09",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-16",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-17",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "02-26",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-25",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-05",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "02-14",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-24",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-10",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-21",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "02-04",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-13",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-30",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-10",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-24",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "04-02",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-14",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-22",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-02",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-14",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "03-22",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-17",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "03-11",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "06-06",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-23",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-01",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-18",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-12",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "02-18",
+      "name": "Eid al-Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-26",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "04-17",
+      "name": "Women's Rights Day"
+    },
+    {
+      "date": "05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "05-03",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-14",
+      "name": "Whit Monday"
+    },
+    {
+      "date": "08-15",
+      "name": "Assumption Day"
+    },
+    {
+      "date": "08-16",
+      "name": "Independence Day"
+    },
+    {
+      "date": "08-17",
+      "name": "Independence Day Holiday"
+    },
+    {
+      "date": "11-01",
+      "name": "All Saints' Day"
+    },
+    {
+      "date": "12-01",
+      "name": "Eid al-Fitr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

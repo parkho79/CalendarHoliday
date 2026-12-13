@@ -1,0 +1,1371 @@
+{
+  "_source": "부룬디: Nager 미지원. 2015~2020 이슬람 명절 일부는 미확인 추정값. python holidays 0.83 BI(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-14",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-18",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "09-24",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "11-02",
+      "name": "Toussaint (observé)"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-02",
+      "name": "Fête Internationale du Travail (observé)"
+    },
+    {
+      "date": "05-05",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-07",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "09-13",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    },
+    {
+      "date": "12-26",
+      "name": "Noël (observé)"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-02",
+      "name": "Jour de l'an (observé)"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "02-06",
+      "name": "Fête de l'Unité (observé)"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-25",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-26",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "09-02",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-10",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-15",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-02",
+      "name": "Anniversaire de l'Indépendance (observé)"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "08-21",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "10-22",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye (observé)"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-30",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-04",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-11",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "08-12",
+      "name": "Aid-El-Adha (observé)"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-14",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore (observé)"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-21",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "05-24",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "05-25",
+      "name": "Aid-El-Fithr (observé)"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-31",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "11-02",
+      "name": "Toussaint (observé)"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-13",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "05-13",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-20",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "08-16",
+      "name": "Assomption (observé)"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-02",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "05-02",
+      "name": "Fête Internationale du Travail (observé)"
+    },
+    {
+      "date": "05-26",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-09",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    },
+    {
+      "date": "12-26",
+      "name": "Noël (observé)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-02",
+      "name": "Jour de l'an (observé)"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "02-06",
+      "name": "Fête de l'Unité (observé)"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "04-21",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-18",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "06-28",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "04-10",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-09",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "06-16",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "06-17",
+      "name": "Aid-El-Adha (observé)"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-14",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore (observé)"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "03-30",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "03-31",
+      "name": "Aid-El-Fithr (observé)"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "04-07",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira (observé)"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-29",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-06",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "06-09",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza (observé)"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "03-20",
+      "name": "Aid-El-Fithr"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-14",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "05-27",
+      "name": "Aid-El-Adha"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "11-02",
+      "name": "Toussaint (observé)"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "03-09",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-06",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "05-16",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-17",
+      "name": "Aid-El-Adha (observé)",
+      "estimated": true
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "08-16",
+      "name": "Assomption (observé)"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "02-26",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-05",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-25",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "02-14",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "04-24",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-10",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-02",
+      "name": "Anniversaire de l'Indépendance (observé)"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "10-22",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye (observé)"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-04",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "04-13",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-30",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-14",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore (observé)"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-24",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "04-02",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "04-07",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira (observé)"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-22",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "06-09",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza (observé)"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-14",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "03-22",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-06",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "08-16",
+      "name": "Assomption (observé)"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-02",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "01-03",
+      "name": "Aid-El-Fithr (observé)",
+      "estimated": true
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "03-11",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-02",
+      "name": "Fête Internationale du Travail (observé)"
+    },
+    {
+      "date": "05-26",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-23",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    },
+    {
+      "date": "12-26",
+      "name": "Noël (observé)"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "01-02",
+      "name": "Jour de l'an (observé)"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "02-06",
+      "name": "Fête de l'Unité (observé)"
+    },
+    {
+      "date": "03-01",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-18",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-12",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Jour de l'an"
+    },
+    {
+      "date": "02-05",
+      "name": "Fête de l'Unité"
+    },
+    {
+      "date": "02-18",
+      "name": "Aid-El-Adha",
+      "estimated": true
+    },
+    {
+      "date": "02-19",
+      "name": "Aid-El-Adha (observé)",
+      "estimated": true
+    },
+    {
+      "date": "04-06",
+      "name": "Commémoration de l'Assassinat du Président Cyprien Ntaryamira"
+    },
+    {
+      "date": "05-01",
+      "name": "Fête Internationale du Travail"
+    },
+    {
+      "date": "05-03",
+      "name": "Jour de l'Ascension"
+    },
+    {
+      "date": "06-08",
+      "name": "Journée Nationale du Patriotisme et Commémoration de la Mort du Président Pierre Nkurunziza"
+    },
+    {
+      "date": "07-01",
+      "name": "Anniversaire de l'Indépendance"
+    },
+    {
+      "date": "07-02",
+      "name": "Anniversaire de l'Indépendance (observé)"
+    },
+    {
+      "date": "08-15",
+      "name": "Assomption"
+    },
+    {
+      "date": "10-13",
+      "name": "Commémoration de l'Assassinat du Héros National, le Prince Louis Rwagasore"
+    },
+    {
+      "date": "10-21",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye"
+    },
+    {
+      "date": "10-22",
+      "name": "Commémoration de l'Assassinat du Président Melchior Ndadaye (observé)"
+    },
+    {
+      "date": "11-01",
+      "name": "Toussaint"
+    },
+    {
+      "date": "12-01",
+      "name": "Aid-El-Fithr",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Noël"
+    }
+  ]
+}
