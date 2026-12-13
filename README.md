@@ -11,7 +11,7 @@ MyCalendar 앱(안드로이드 캘린더 앱)이 표시하는 공휴일 데이�
   두 경로로 받습니다.
   1. **빌드 시점 번들**: MyCalendar 저장소의 `sync_holidays_from_calendarholiday.py`가 여기
      결과물을 복사해서 `app/src/main/assets/holidays/`에 커밋 — APK에 포함되어 오프라인
-     최초 실행에도 즉시 표시됨(47개국 합쳐도 gzip 기준 약 24KB).
+     최초 실행에도 즉시 표시됨(62개국 합쳐도 gzip 기준 약 24KB).
   2. **런타임 갱신**: 앱의 `HolidayListInstaller`가 `raw.githubusercontent.com/parkho79/
      CalendarHoliday/main/holiday_list_{code}.json`을 ETag 조건부 GET으로 주기적으로 확인해서,
      앱 업데이트 없이도 이미 설치된 사용자에게 최신 데이터를 반영합니다.
@@ -24,15 +24,15 @@ MyCalendar 앱(안드로이드 캘린더 앱)이 표시하는 공휴일 데이�
 
 `generate_holidays.command`(Mac) 또는 `generate_holidays.bat`(Windows)를 더블클릭하면
 python3/`requests` 설치를 확인한 뒤 `update_holidays.py`를 실행하고, 끝나면 **OK/NOK**를
-표시하고 아무 키나 누르면 창이 닫힙니다(47개국 전체).
+표시하고 아무 키나 누르면 창이 닫힙니다(62개국 전체).
 
 터미널에서 직접 `python3 update_holidays.py`를 실행할 때는 국가 코드를 인자로 줘서 그
 나라들만 처리할 수 있습니다(예: `python3 update_holidays.py kr pe`) — 정정 하나 검증하려고
-매번 47개국 API를 전부 호출할 필요 없게. 인자 없이 실행하면 기존대로 전체를 처리합니다.
+매번 62개국 API를 전부 호출할 필요 없게. 인자 없이 실행하면 기존대로 전체를 처리합니다.
 
 내부적으로:
 
-- **Nager.Date**(date.nager.at, 무료·키 불필요) 지원국 중 36개국은 이걸 우선 사용합니다.
+- **Nager.Date**(date.nager.at, 무료·키 불필요) 지원국 중 51개국은 이걸 우선 사용합니다.
   `global == true && "Public" in types`만 채택해서, 문화적 기념일(밸런타인데이, 부활절 등)이
   섞여 들어오는 걸 막습니다. 단, Nager가 실제로는 전국 공휴일인데 `global: false`로 잘못
   분류해둔 경우가 있음을 2026-09-12에 38개국 전수 확인으로 발견함(영국 New Year's Day, 호주
@@ -80,9 +80,10 @@ MyCalendar 저장소에서 `python3 sync_holidays_from_calendarholiday.py`를 �
 
 ## 전수조사 이력
 
-- **2026-11-22: 전 파일(국가 47 + 독일 주 16) × 2015~2035년(데이터 전 범위) 전수조사 완료.** 연도별로 python `holidays` 0.83
+- **2026-11-22: 전 파일(당시 국가 47 + 독일 주 16) × 2015~2035년(데이터 전 범위) 전수조사 완료.** 연도별로 python `holidays` 0.83
   참조값과 날짜를 대조하고, 차이는 법령·정부 발표·천문 계산으로 판단해 `holiday_corrections.json`(수기 원본 국가는
   `manual/`)과 결과 JSON을 같이 고쳤다(생성 스크립트 재실행 없이). 결과와 남은 결정은 MyCalendar `docs/refactoring-log.md` 11-22.
+- **2026-12-14: EU 미지원국·아이슬란드 15개국(cz·sk·hu·ro·bg·gr·hr·si·ee·lv·lt·lu·mt·cy·is)을 추가하며 2015~2035 전수조사.** 정정 내용은 `holiday_corrections.json` `_readme` 12-14.
 - **같은 범위의 전수조사를 다시 요청받으면 "이미 했다(날짜·범위)"고 먼저 알리고 다시 할지 묻는다.** 지난 해는 바뀌지 않는다.
 
 ### 해마다 할 일
