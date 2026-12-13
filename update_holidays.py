@@ -11,7 +11,7 @@
 - 정부 공식 목록과 두 소스가 크게 어긋나는 4개국(in, eg, ph, uy)은 manual/{code}.json(사람이 옮겨 적은
   원본)을 소스로 쓴다.
 - 독일은 주(州)마다 그 주에만 있는 공휴일을 holiday_list_de-{주}.json으로 따로 만든다(REGION_COUNTRIES).
-- Nager 미지원 또는 데이터 결측 7개국(tw, th, my, il, sa, ae, vn)은 Google Calendar
+- Nager 미지원 또는 데이터 결측 9개국(tw, th, my, il, sa, ae, vn, bd, lk)은 Google Calendar
   공휴일 캘린더에서 생성. vn은 Nager 자체 지원국이지만 음력 공휴일(뗏, 훙브엉기념일)이
   통째로 빠져있어 여기로 옮김.
 - holiday_corrections.json에 등록된 국가별 add/remove 규칙을 마지막에 적용한다. 원본이 실제로는
@@ -22,9 +22,9 @@
 API 키는 코드에 넣지 않고 GOOGLE_API_KEY 환경변수 또는 .google_api_key 파일(git 추적 제외)에서
 읽는다.
 
-사용법: `python3 update_holidays.py` (인자 없음, 212개국 전체 — 더블클릭 런처도 이 방식)
+사용법: `python3 update_holidays.py` (인자 없음, 214개국 전체 — 더블클릭 런처도 이 방식)
         `python3 update_holidays.py kr pe` (국가 코드를 인자로 주면 그 나라들만 처리 — 정정
-        하나 검증하려고 매번 212개국을 다 돌릴 필요 없게)
+        하나 검증하려고 매번 214개국을 다 돌릴 필요 없게)
 """
 import json
 import os
@@ -105,7 +105,7 @@ REGION_COUNTRIES = {
 # 사용자 대부분이 영어를 쓴다(2026-11-22, 공휴일 노출 때).
 NAGER_ENGLISH_NAME = {'IE'}
 
-# Nager 미지원(또는 데이터 결측으로 제외) 7개국(in은 manual로 옮김): Google Calendar 방식
+# Nager 미지원(또는 데이터 결측으로 제외) 9개국(in은 manual로 옮김): Google Calendar 방식
 GOOGLE_ONLY_CALENDARS = {
     'tw': {'id': 'zh-tw.taiwan#holiday@group.v.calendar.google.com'},
     'th': {'id': 'th.th#holiday@group.v.calendar.google.com'},
@@ -114,6 +114,9 @@ GOOGLE_ONLY_CALENDARS = {
     'vn': {'id': 'vi.vietnamese#holiday@group.v.calendar.google.com'},
     'sa': {'id': 'ar.saudiarabian#holiday@group.v.calendar.google.com'},
     'ae': {'id': 'ar.ae#holiday@group.v.calendar.google.com'},
+    # 2026-12-14: python holidays에 bd는 이슬람 명절이 없고 lk는 2026~이 비어 있어 Google(2021~2027만 제공, 이름은 영어뿐)
+    'bd': {'id': 'en.bd#holiday@group.v.calendar.google.com'},
+    'lk': {'id': 'en.lk#holiday@group.v.calendar.google.com'},
 }
 
 
@@ -446,8 +449,8 @@ def build_google_holidays(calendar_id, api_key):
 
 
 def main():
-    # 인자 없이 실행(더블클릭 런처 포함)하면 기존대로 212개국 전체. 국가 코드를 인자로 주면
-    # 그 나라들만 처리 — 수정 하나 검증하려고 212개국 API를 매번 전부 호출할 필요 없게.
+    # 인자 없이 실행(더블클릭 런처 포함)하면 기존대로 214개국 전체. 국가 코드를 인자로 주면
+    # 그 나라들만 처리 — 수정 하나 검증하려고 214개국 API를 매번 전부 호출할 필요 없게.
     # 예: python3 update_holidays.py kr pe
     requested = {code.lower() for code in sys.argv[1:]}
     if requested:
