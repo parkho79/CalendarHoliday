@@ -16,7 +16,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2016": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -30,7 +30,7 @@
       { "date": "08-09", "name": "National Women's Day" },
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
-      { "date": "12-26", "name": "St. Stephen's Day" },
+      { "date": "12-26", "name": "Day of Goodwill" },
       { "date": "12-27", "name": "Christmas Day" }
     ],
     "2017": [
@@ -45,7 +45,7 @@
       { "date": "09-25", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2018": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -59,7 +59,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-17", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2019": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -74,7 +74,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2020": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -88,7 +88,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2021": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -103,7 +103,7 @@
       { "date": "11-01", "name": "Municipal Elections" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-27", "name": "St. Stephen's Day" }
+      { "date": "12-27", "name": "Day of Goodwill" }
     ],
     "2022": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -117,7 +117,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-27", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2023": [
       { "date": "01-02", "name": "New Year's Day" },
@@ -132,7 +132,7 @@
       { "date": "12-15", "name": "Springboks Victory" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2024": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -147,7 +147,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2025": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -161,7 +161,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2026": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -176,7 +176,7 @@
       { "date": "11-04", "name": "Election Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2027": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -190,7 +190,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-27", "name": "St. Stephen's Day" }
+      { "date": "12-27", "name": "Day of Goodwill" }
     ],
     "2028": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -204,7 +204,7 @@
       { "date": "09-25", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2029": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -218,7 +218,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-17", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2030": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -232,7 +232,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2031": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -246,7 +246,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2032": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -260,7 +260,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-27", "name": "St. Stephen's Day" }
+      { "date": "12-27", "name": "Day of Goodwill" }
     ],
     "2033": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -274,7 +274,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-27", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2034": [
       { "date": "01-02", "name": "New Year's Day" },
@@ -288,7 +288,7 @@
       { "date": "09-25", "name": "Heritage Day" },
       { "date": "12-16", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ],
     "2035": [
       { "date": "01-01", "name": "New Year's Day" },
@@ -302,7 +302,7 @@
       { "date": "09-24", "name": "Heritage Day" },
       { "date": "12-17", "name": "Day of Reconciliation" },
       { "date": "12-25", "name": "Christmas Day" },
-      { "date": "12-26", "name": "St. Stephen's Day" }
+      { "date": "12-26", "name": "Day of Goodwill" }
     ]
   }
 }

@@ -33,6 +33,7 @@
       { "date": "09-18", "name": "Fiestas Patrias" },
       { "date": "09-19", "name": "Día de las Glorias del Ejército" },
       { "date": "10-10", "name": "Día del Descubrimiento de Dos Mundos" },
+      { "date": "10-23", "name": "Día de elecciones" },
       { "date": "10-31", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
@@ -47,6 +48,7 @@
       { "date": "05-01", "name": "Día del Trabajo" },
       { "date": "05-21", "name": "Día de las Glorias Navales" },
       { "date": "06-26", "name": "San Pedro y San Pablo" },
+      { "date": "07-02", "name": "Día de elecciones" },
       { "date": "07-16", "name": "Virgen del Carmen" },
       { "date": "08-15", "name": "Asunción de la Virgen" },
       { "date": "09-18", "name": "Fiestas Patrias" },
@@ -54,7 +56,9 @@
       { "date": "10-09", "name": "Día del Descubrimiento de Dos Mundos" },
       { "date": "10-27", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
+      { "date": "11-19", "name": "Día de elecciones" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
+      { "date": "12-17", "name": "Día de elecciones" },
       { "date": "12-25", "name": "Navidad / Natividad del Señor" }
     ],
     "2018": [
@@ -105,6 +109,7 @@
       { "date": "09-18", "name": "Fiestas Patrias" },
       { "date": "09-19", "name": "Día de las Glorias del Ejército" },
       { "date": "10-12", "name": "Día del Descubrimiento de Dos Mundos" },
+      { "date": "10-25", "name": "Plebiscito nacional" },
       { "date": "10-31", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
@@ -115,10 +120,13 @@
       { "date": "04-02", "name": "Viernes Santo" },
       { "date": "04-03", "name": "Sábado Santo" },
       { "date": "05-01", "name": "Día del Trabajo" },
+      { "date": "05-15", "name": "Día de elecciones" },
+      { "date": "05-16", "name": "Día de elecciones" },
       { "date": "05-21", "name": "Día de las Glorias Navales" },
       { "date": "06-21", "name": "Día Nacional de los Pueblos Indígenas" },
       { "date": "06-28", "name": "San Pedro y San Pablo" },
       { "date": "07-16", "name": "Virgen del Carmen" },
+      { "date": "07-18", "name": "Día de elecciones" },
       { "date": "08-15", "name": "Asunción de la Virgen" },
       { "date": "09-17", "name": "Fiestas Patrias" },
       { "date": "09-18", "name": "Fiestas Patrias" },
@@ -126,7 +134,9 @@
       { "date": "10-11", "name": "Día del Descubrimiento de Dos Mundos" },
       { "date": "10-31", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
+      { "date": "11-21", "name": "Día de elecciones" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
+      { "date": "12-19", "name": "Día de elecciones" },
       { "date": "12-25", "name": "Navidad / Natividad del Señor" }
     ],
     "2022": [
@@ -155,6 +165,7 @@
       { "date": "04-07", "name": "Viernes Santo" },
       { "date": "04-08", "name": "Sábado Santo" },
       { "date": "05-01", "name": "Día del Trabajo" },
+      { "date": "05-07", "name": "Día de elecciones" },
       { "date": "05-21", "name": "Día de las Glorias Navales" },
       { "date": "06-21", "name": "Día Nacional de los Pueblos Indígenas" },
       { "date": "06-26", "name": "San Pedro y San Pablo" },
@@ -166,6 +177,7 @@
       { "date": "10-27", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
+      { "date": "12-17", "name": "Plebiscito nacional" },
       { "date": "12-25", "name": "Navidad / Natividad del Señor" }
     ],
     "2024": [
@@ -182,6 +194,7 @@
       { "date": "09-19", "name": "Día de las Glorias del Ejército" },
       { "date": "09-20", "name": "Fiestas Patrias" },
       { "date": "10-12", "name": "Día del Descubrimiento de Dos Mundos" },
+      { "date": "10-27", "name": "Día de elecciones" },
       { "date": "10-31", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
@@ -202,7 +215,9 @@
       { "date": "10-12", "name": "Día del Descubrimiento de Dos Mundos" },
       { "date": "10-31", "name": "Día Nacional de las Iglesias Evangélicas y Protestantes" },
       { "date": "11-01", "name": "Día de Todos los Santos" },
+      { "date": "11-16", "name": "Día de elecciones" },
       { "date": "12-08", "name": "Inmaculada Concepción" },
+      { "date": "12-14", "name": "Día de elecciones" },
       { "date": "12-25", "name": "Navidad / Natividad del Señor" }
     ],
     "2026": [
