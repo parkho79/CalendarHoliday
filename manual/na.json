@@ -1,0 +1,1213 @@
+{
+  "_source": "나미비아: 9/10 여성·인권의 날(2005~ 12/10에서 옮김)·선거일·주말 대체가 Nager와 달라 python holidays로. python holidays 0.83 NA(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-14",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "11-27",
+      "name": "Regional Election Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-25",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-28",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-02",
+      "name": "Workers' Day (observed)"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "09-11",
+      "name": "Day of the Namibian Women and International Human Rights Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-30",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-10",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "08-27",
+      "name": "Heroes' Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-19",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-30",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "11-27",
+      "name": "General Election Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-10",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-13",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-21",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "11-25",
+      "name": "Regional Election Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-22",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "04-02",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-05",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-13",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Family Day (observed)"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-15",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-02",
+      "name": "Workers' Day (observed)"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-07",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-18",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "09-11",
+      "name": "Day of the Namibian Women and International Human Rights Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "02-25",
+      "name": "Burial ceremony of Dr. Hage Gottfried Geingob"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-29",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-01",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "11-27",
+      "name": "General Election Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-01",
+      "name": "Burial ceremony of Dr. Sam Shafiishuna Nujoma"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-18",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-21",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Cassinga Day (observed)"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Africa Day (observed)"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "05-29",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-03",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-06",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-14",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-22",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Family Day (observed)"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-14",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-17",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "09-11",
+      "name": "Day of the Namibian Women and International Human Rights Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-30",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-02",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-10",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "08-27",
+      "name": "Heroes' Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-19",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-22",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "05-30",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-11",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-14",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Cassinga Day (observed)"
+    },
+    {
+      "date": "05-22",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Africa Day (observed)"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-22",
+      "name": "Independence Day (observed)"
+    },
+    {
+      "date": "03-26",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-29",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-06",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    },
+    {
+      "date": "12-27",
+      "name": "Family Day (observed)"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-15",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-18",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-02",
+      "name": "Workers' Day (observed)"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-26",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "New Year's Day (observed)"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "04-07",
+      "name": "Good Friday"
+    },
+    {
+      "date": "04-10",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-18",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "09-11",
+      "name": "Day of the Namibian Women and International Human Rights Day (observed)"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Independence Day"
+    },
+    {
+      "date": "03-23",
+      "name": "Good Friday"
+    },
+    {
+      "date": "03-26",
+      "name": "Easter Monday"
+    },
+    {
+      "date": "05-01",
+      "name": "Workers' Day"
+    },
+    {
+      "date": "05-03",
+      "name": "Ascension Day"
+    },
+    {
+      "date": "05-04",
+      "name": "Cassinga Day"
+    },
+    {
+      "date": "05-25",
+      "name": "Africa Day"
+    },
+    {
+      "date": "05-28",
+      "name": "Genocide Remembrance Day"
+    },
+    {
+      "date": "08-26",
+      "name": "Heroes' Day"
+    },
+    {
+      "date": "08-27",
+      "name": "Heroes' Day (observed)"
+    },
+    {
+      "date": "09-10",
+      "name": "Day of the Namibian Women and International Human Rights Day"
+    },
+    {
+      "date": "12-25",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "12-26",
+      "name": "Family Day"
+    }
+  ]
+}

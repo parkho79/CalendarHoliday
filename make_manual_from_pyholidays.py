@@ -20,6 +20,8 @@ LAST_CONFIRMED_YEAR = 2026
 # 국가별 python holidays 범주 — 기본은 public. cr은 pago no obligatorio 공휴일(8/2·8/31·12/1)도 쉬는 날이라 optional 포함
 CATEGORIES = {
     'cr': ('public', 'optional'),
+    # mo: 노동법 의무 휴일(public)만이면 연 10일 — 정부 공휴일(government)과 성금요일(python은 optional)까지
+    'mo': ('public', 'government', 'optional'),
 }
 
 # 국가별 원본 근거(_source 첫머리)
@@ -48,6 +50,31 @@ NOTES = {
     'mk': '북마케도니아: 전 국민 공휴일만(public, 민족·종교별 휴일 제외).',
     'ke': '케냐: Nager에 이드·주말 대체가 없어 python holidays로.',
     'qa': '카타르: Nager 미지원. 주말 금·토.',
+    # 2026-12-14 3차(이슬람 명절 추정값이 없는 나라)
+    'by': '벨라루스: Nager에 정부 이동일(перанесены, 지난해만)·정교회·가톨릭 부활절이 없어 python holidays로.',
+    'mn': '몽골: Nager에 차강사르·나담이 없어 python holidays로.',
+    'kh': '캄보디아: Nager 미지원.',
+    'la': '라오스: Nager 미지원.',
+    'mo': '마카오: Nager 미지원. 정부 공휴일(government)까지, 오후 반일 제외.',
+    'cu': '쿠바: Nager에 12/31·주말 대체가 없어 python holidays로.',
+    'jm': '자메이카: Nager에 주말 대체가 없어 python holidays로.',
+    'ht': '아이티: Nager에 비공휴일(재의 수요일·성목요일 등)이 섞여 python holidays로.',
+    'ao': '앙골라: 다리 휴일(ponte, Lei 11/18 규칙)이 Nager와 달라 python holidays로.',
+    'mz': '모잠비크: 일요일 대체(ponte)가 Nager에 없어 python holidays로.',
+    'zw': '짐바브웨: 주말 대체가 Nager에 없어 python holidays로.',
+    'zm': '잠비아: Nager에 주말 대체·선거일이 없고 비공휴일(부활절 일요일)이 있어 python holidays로.',
+    'na': '나미비아: 9/10 여성·인권의 날(2005~ 12/10에서 옮김)·선거일·주말 대체가 Nager와 달라 python holidays로.',
+    'bw': '보츠와나: Nager에 성토요일·대통령의 날 둘째 날·주말 대체가 없어 python holidays로.',
+    'bs': '바하마: 2014 개정(다수결 통치의 날 1/10, 노동절 6월 첫 금요일)이 Nager와 달라 python holidays로.',
+    'mg': '마다가스카르: Nager 원본이 적어 python holidays로. 어머니·아버지의 날(일요일 기념일)은 넣지 않음.',
+    'ci': '코트디부아르: Nager에 이슬람 명절·다음 날 휴일이 없어 python holidays로.',
+}
+
+# 국가별로 넣지 않을 이름(공휴일이 아닌 기념일)
+EXCLUDE_NAMES = {
+    'mg': {"Fetin'ny reny", "Fetin'ny ray"},
+    # 마카오 오후 반일 휴무(반일은 넣지 않는다)
+    'mo': {'農曆除夕（下午）', '除夕（下午）'},
 }
 
 # 2026년 이전 python 추정값을 실제 날짜로: (연도, 원래 MM-DD, 바꿀 MM-DD 또는 None=삭제, 이름 또는 None=그대로). 추가는 원래 날짜를 None으로
@@ -88,6 +115,8 @@ def main():
                 # 같은 날 이름이 여러 개면 python holidays가 "; "로 이어 준다 — 항목을 나눠 생성기 merge_same_date가 "·"로 합치게
                 estimated = marked.get(d) != ref.get(d)
                 for name in ref.get_list(d):
+                    if name in EXCLUDE_NAMES.get(code, ()):
+                        continue
                     entry = {'date': d.strftime('%m-%d'), 'name': name}
                     if estimated:
                         entry['estimated'] = True

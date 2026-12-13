@@ -22,9 +22,9 @@
 API 키는 코드에 넣지 않고 GOOGLE_API_KEY 환경변수 또는 .google_api_key 파일(git 추적 제외)에서
 읽는다.
 
-사용법: `python3 update_holidays.py` (인자 없음, 88개국 전체 — 더블클릭 런처도 이 방식)
+사용법: `python3 update_holidays.py` (인자 없음, 105개국 전체 — 더블클릭 런처도 이 방식)
         `python3 update_holidays.py kr pe` (국가 코드를 인자로 주면 그 나라들만 처리 — 정정
-        하나 검증하려고 매번 88개국을 다 돌릴 필요 없게)
+        하나 검증하려고 매번 105개국을 다 돌릴 필요 없게)
 """
 import json
 import os
@@ -125,7 +125,9 @@ MANUAL_COUNTRIES = {'in', 'eg', 'ph', 'uy',
                     # 2026-12-14: Nager가 크게 틀린 13개국 — make_manual_from_pyholidays.py로 생성
                     'ec', 'bo', 'py', 've', 'cr', 'pa', 'gt', 'do', 'hn', 'md', 'am', 'rs', 'me',
                     # 2026-12-14 2차(이슬람 명절 국가) — 2027~ 이슬람 명절은 estimated
-                    'pk', 'ng', 'kz', 'uz', 'az', 'al', 'ba', 'mk', 'ke', 'qa'}
+                    'pk', 'ng', 'kz', 'uz', 'az', 'al', 'ba', 'mk', 'ke', 'qa',
+                    # 2026-12-14 3차(이슬람 명절 추정값이 없는 나라)
+                    'by', 'mn', 'kh', 'la', 'mo', 'cu', 'jm', 'ht', 'ao', 'mz', 'zw', 'zm', 'na', 'bw', 'bs', 'mg', 'ci'}
 MANUAL_DIR = SCRIPT_DIR / 'manual'
 
 
@@ -436,8 +438,8 @@ def build_google_holidays(calendar_id, api_key):
 
 
 def main():
-    # 인자 없이 실행(더블클릭 런처 포함)하면 기존대로 88개국 전체. 국가 코드를 인자로 주면
-    # 그 나라들만 처리 — 수정 하나 검증하려고 88개국 API를 매번 전부 호출할 필요 없게.
+    # 인자 없이 실행(더블클릭 런처 포함)하면 기존대로 105개국 전체. 국가 코드를 인자로 주면
+    # 그 나라들만 처리 — 수정 하나 검증하려고 105개국 API를 매번 전부 호출할 필요 없게.
     # 예: python3 update_holidays.py kr pe
     requested = {code.lower() for code in sys.argv[1:]}
     if requested:
