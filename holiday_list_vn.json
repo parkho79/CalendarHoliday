@@ -241,6 +241,7 @@
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
       { "date": "05-03", "name": "ngày nghỉ Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-03", "name": "Quốc khánh" },
       { "date": "11-24", "name": "Ngày Văn hoá Việt Nam" }
@@ -259,6 +260,7 @@
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động·ngày nghỉ Ngày giải phóng" },
       { "date": "05-02", "name": "ngày nghỉ Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-01", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-04", "name": "Quốc khánh quan sát" },
@@ -275,6 +277,7 @@
       { "date": "04-23", "name": "Giỗ tổ Hùng Vương" },
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-03", "name": "Quốc khánh quan sát" },
       { "date": "09-04", "name": "ngày nghỉ Quốc khánh" },
@@ -292,6 +295,8 @@
       { "date": "04-12", "name": "Giỗ tổ Hùng Vương" },
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
+      { "date": "07-29", "name": "ngày nghỉ Ngày Thương binh, Liệt sĩ" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-03", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "11-24", "name": "Ngày Văn hoá Việt Nam" }
@@ -308,6 +313,8 @@
       { "date": "04-01", "name": "Giỗ tổ Hùng Vương" },
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
+      { "date": "07-28", "name": "ngày nghỉ Ngày Thương binh, Liệt sĩ" },
       { "date": "09-01", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "11-24", "name": "Ngày Văn hoá Việt Nam" }
@@ -325,6 +332,7 @@
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
       { "date": "05-03", "name": "ngày nghỉ Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-03", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "11-24", "name": "Ngày Văn hoá Việt Nam" }
@@ -344,6 +352,7 @@
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
       { "date": "05-02", "name": "ngày nghỉ Ngày giải phóng" },
       { "date": "05-03", "name": "ngày nghỉ Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-01", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "11-24", "name": "Ngày Văn hoá Việt Nam" }
@@ -362,6 +371,7 @@
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
       { "date": "05-02", "name": "ngày nghỉ Ngày giải phóng" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-01", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-04", "name": "ngày nghỉ Quốc khánh" },
@@ -379,6 +389,7 @@
       { "date": "04-17", "name": "Giỗ tổ Hùng Vương" },
       { "date": "04-30", "name": "Ngày giải phóng" },
       { "date": "05-01", "name": "Ngày Quốc tế Lao động" },
+      { "date": "07-27", "name": "Ngày Thương binh, Liệt sĩ" },
       { "date": "09-02", "name": "Quốc khánh" },
       { "date": "09-03", "name": "Quốc khánh (ngày lễ bổ sung)" },
       { "date": "09-04", "name": "ngày nghỉ Quốc khánh" },
