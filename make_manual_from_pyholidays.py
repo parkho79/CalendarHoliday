@@ -11,6 +11,8 @@ from pathlib import Path
 import holidays
 
 SCRIPT_DIR = Path(__file__).resolve().parent
+# Google 공휴일 캘린더와 대조한 자동 고침(2021~2026 이슬람 명절)
+GOOGLE_FIXES = json.loads((SCRIPT_DIR / 'pyholidays_google_fixes.json').read_text(encoding='utf-8'))
 MANUAL_DIR = SCRIPT_DIR / 'manual'
 START_YEAR = 2015
 END_YEAR = 2035
@@ -81,7 +83,28 @@ NOTES = {
     'ly': '리비아: Nager 미지원. 주말 금·토.',
     'af': '아프가니스탄: Nager 미지원.',
     'ps': '팔레스타인: Nager 미지원. 주말 금·토.',
+    # 2026-12-14 5차(지난해 이슬람 명절 추정값이 많은 나라): 2021~2026은 pyholidays_google_fixes.json으로 고침, 2015~2020 추정값은 확인 소스가 없어 estimated로 남김
+    'ma': '모로코: Nager 이슬람 명절 날짜가 하루씩 일러 python holidays로. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'dz': '알제리: 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'tn': '튀니지. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'jo': '요르단: 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'kw': '쿠웨이트: Nager 미지원. 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'bh': '바레인: 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'om': '오만: Nager 미지원. 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'gh': '가나. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'ug': '우간다. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'et': '에티오피아: 에티오피아력 공휴일은 python holidays 계산. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'cm': '카메룬. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'sn': '세네갈. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'bn': '브루나이: 주말 금·일. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'mv': '몰디브: 주말 금·토. 2021~2026 이드 알피트르는 Google에 없음(python 값). 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'kg': '키르기스스탄. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'sd': '수단: 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
+    'ye': '예멘: 주말 금·토. 2015~2020 이슬람 명절 일부는 미확인 추정값.',
 }
+
+# 이슬람 명절을 실제 날짜와 대조한 첫해(이보다 앞은 estimated로 남김) — 없으면 START_YEAR
+CONFIRMED_FROM = {code: 2021 for code in ['ma', 'dz', 'tn', 'jo', 'kw', 'bh', 'om', 'gh', 'ug', 'et', 'cm', 'sn', 'bn', 'mv', 'kg', 'sd', 'ye']}
 
 # 국가별로 넣지 않을 이름(공휴일이 아닌 기념일)
 EXCLUDE_NAMES = {
@@ -144,9 +167,9 @@ def main():
                         entry['estimated'] = True
                     entries.append(entry)
             data[str(year)] = entries
-        apply_fixes(data, FIXES.get(code, []))
+        apply_fixes(data, FIXES.get(code, []) + [tuple(f) for f in GOOGLE_FIXES.get(code, [])])
         # 지난해(LAST_CONFIRMED_YEAR 이하)는 FIXES로 실제 날짜를 맞췄으므로 추정 표시를 뗀다
-        for year in range(START_YEAR, LAST_CONFIRMED_YEAR + 1):
+        for year in range(CONFIRMED_FROM.get(code, START_YEAR), LAST_CONFIRMED_YEAR + 1):
             for e in data[str(year)]:
                 e.pop('estimated', None)
         path = MANUAL_DIR / f'{code}.json'

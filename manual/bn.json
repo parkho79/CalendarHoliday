@@ -1,0 +1,1822 @@
+{
+  "_source": "브루나이: 주말 금·일. 2015~2020 이슬람 명절 일부는 미확인 추정값. python holidays 0.83 BN(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-03",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "02-19",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "05-16",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-01",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei (diperhatikan)"
+    },
+    {
+      "date": "06-18",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "07-04",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-17",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "07-18",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "07-19",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "07-20",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "07-21",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "09-24",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "10-14",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "12-24",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Natal (diperhatikan)"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Awal Tahun Masihi (diperhatikan)"
+    },
+    {
+      "date": "02-08",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "05-05",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-06",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "06-22",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "07-06",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "07-07",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "07-08",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "07-09",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-16",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    },
+    {
+      "date": "09-12",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "10-02",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "10-03",
+      "name": "Awal Tahun Hijrah (diperhatikan)"
+    },
+    {
+      "date": "12-12",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Natal (diperhatikan)"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Awal Tahun Masihi (diperhatikan)"
+    },
+    {
+      "date": "01-28",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "04-24",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "05-27",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-12",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "06-25",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-26",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-27",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-28",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "09-01",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "09-02",
+      "name": "Hari Raya Aidil Adha (diperhatikan)"
+    },
+    {
+      "date": "09-22",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "09-23",
+      "name": "Awal Tahun Hijrah (diperhatikan)"
+    },
+    {
+      "date": "10-05",
+      "name": "Jubli Emas Sultan Hassanal Bolkiah"
+    },
+    {
+      "date": "12-01",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-02",
+      "name": "Maulidur Rasul (diperhatikan)"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "02-16",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-17",
+      "name": "Tahun Baru Cina (diperhatikan)"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "04-14",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "05-17",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-02",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "06-15",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-16",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-17",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-18",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "06-19",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-16",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    },
+    {
+      "date": "08-22",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "09-11",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "11-20",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "02-05",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "04-03",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "05-06",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "05-22",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-01",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei (diperhatikan)"
+    },
+    {
+      "date": "06-05",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-06",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-07",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "06-08",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "08-11",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "08-12",
+      "name": "Hari Raya Aidil Adha (diperhatikan)"
+    },
+    {
+      "date": "09-01",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "09-02",
+      "name": "Awal Tahun Hijrah (diperhatikan)"
+    },
+    {
+      "date": "11-09",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-25",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "03-22",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "03-23",
+      "name": "Israk dan Mikraj (diperhatikan)"
+    },
+    {
+      "date": "04-24",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "04-25",
+      "name": "Hari Pertama Berpuasa (diperhatikan)"
+    },
+    {
+      "date": "05-10",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "05-11",
+      "name": "Hari Nuzul Al-Quran (diperhatikan)"
+    },
+    {
+      "date": "05-24",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-25",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-26",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-27",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-01",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-31",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "08-01",
+      "name": "Hari Raya Aidil Adha (diperhatikan)"
+    },
+    {
+      "date": "08-20",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "10-29",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Natal (diperhatikan)"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Awal Tahun Masihi (diperhatikan)"
+    },
+    {
+      "date": "02-12",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-13",
+      "name": "Tahun Baru Cina (diperhatikan)"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "03-11",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "04-13",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "04-29",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "05-13",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-14",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-15",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-17",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-20",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "08-10",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "10-19",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "02-01",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-28",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "04-03",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "04-04",
+      "name": "Hari Pertama Berpuasa (diperhatikan)"
+    },
+    {
+      "date": "04-19",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "05-02",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-03",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-04",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-09",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-16",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    },
+    {
+      "date": "07-30",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "10-08",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Natal (diperhatikan)"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Awal Tahun Masihi (diperhatikan)"
+    },
+    {
+      "date": "01-22",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "01-23",
+      "name": "Tahun Baru Cina (diperhatikan)"
+    },
+    {
+      "date": "02-18",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "03-23",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "04-08",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "04-22",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-23",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-24",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-25",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-29",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-19",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "09-28",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "02-08",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "02-10",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "03-12",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "03-28",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "04-10",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-11",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-12",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-13",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-01",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei (diperhatikan)"
+    },
+    {
+      "date": "06-17",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "07-07",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "07-08",
+      "name": "Awal Tahun Hijrah (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "09-16",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-27",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "01-29",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "03-02",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "03-03",
+      "name": "Hari Pertama Berpuasa (diperhatikan)"
+    },
+    {
+      "date": "03-18",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "03-31",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-01",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "04-02",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-07",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "06-27",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "06-28",
+      "name": "Awal Tahun Hijrah (diperhatikan)"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "09-05",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "09-06",
+      "name": "Maulidur Rasul (diperhatikan)"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-16",
+      "name": "Israk dan Mikraj"
+    },
+    {
+      "date": "01-17",
+      "name": "Israk dan Mikraj (diperhatikan)"
+    },
+    {
+      "date": "02-17",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-18",
+      "name": "Hari Pertama Berpuasa"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "03-06",
+      "name": "Hari Nuzul Al-Quran"
+    },
+    {
+      "date": "03-07",
+      "name": "Hari Nuzul Al-Quran (diperhatikan)"
+    },
+    {
+      "date": "03-20",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "03-21",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "03-22",
+      "name": "Hari Raya Aidil Fitri"
+    },
+    {
+      "date": "03-23",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "03-24",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)"
+    },
+    {
+      "date": "05-28",
+      "name": "Hari Raya Aidil Adha"
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-01",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei (diperhatikan)"
+    },
+    {
+      "date": "06-16",
+      "name": "Awal Tahun Hijrah"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "08-25",
+      "name": "Maulidur Rasul"
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Natal (diperhatikan)"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Awal Tahun Masihi (diperhatikan)"
+    },
+    {
+      "date": "01-05",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "02-06",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-08",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "03-09",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-10",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "03-11",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "05-16",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-17",
+      "name": "Hari Raya Aidil Adha (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-06",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "06-07",
+      "name": "Awal Tahun Hijrah (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "08-14",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-26",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "01-28",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "01-29",
+      "name": "Hari Pertama Berpuasa (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-13",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "02-14",
+      "name": "Hari Nuzul Al-Quran (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-26",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-27",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-28",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-29",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-05",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-06",
+      "name": "Hari Raya Aidil Adha (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-25",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "08-03",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "12-14",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-16",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "02-01",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "02-13",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-14",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-15",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-16",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-17",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "04-24",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-14",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-16",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    },
+    {
+      "date": "07-24",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "12-03",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-05",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "01-21",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "02-03",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-04",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-04",
+      "name": "Tahun Baru Cina (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-05",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-06",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "04-13",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "05-03",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "05-04",
+      "name": "Awal Tahun Hijrah (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-01",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei (diperhatikan)"
+    },
+    {
+      "date": "07-13",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "11-23",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-11",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "01-23",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "01-24",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-25",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-26",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-27",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "01-28",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "04-02",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-23",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-02",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "11-12",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "12-15",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    },
+    {
+      "date": "12-31",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-14",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-15",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-16",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-17",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-11",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "03-22",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "04-11",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "04-12",
+      "name": "Awal Tahun Hijrah (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-20",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "06-21",
+      "name": "Maulidur Rasul (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "11-01",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "12-04",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "12-20",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-03",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-04",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "01-05",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "01-31",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "03-11",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-12",
+      "name": "Hari Raya Aidil Adha (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "04-01",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "04-02",
+      "name": "Awal Tahun Hijrah (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "06-09",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-16",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    },
+    {
+      "date": "10-21",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "10-22",
+      "name": "Israk dan Mikraj (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "11-23",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "12-09",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "12-10",
+      "name": "Hari Nuzul Al-Quran (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "12-23",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-24",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Natal (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "12-26",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "12-27",
+      "name": "Hari Natal (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "12-27",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "01-02",
+      "name": "Awal Tahun Masihi (diperhatikan)"
+    },
+    {
+      "date": "02-19",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-20",
+      "name": "Tahun Baru Cina (diperhatikan)"
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "03-01",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "03-21",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "05-30",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "10-10",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "11-12",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "11-13",
+      "name": "Hari Pertama Berpuasa (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "11-28",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "12-12",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-13",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-14",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "Awal Tahun Masihi"
+    },
+    {
+      "date": "02-08",
+      "name": "Tahun Baru Cina"
+    },
+    {
+      "date": "02-18",
+      "name": "Hari Raya Aidil Adha",
+      "estimated": true
+    },
+    {
+      "date": "02-19",
+      "name": "Hari Raya Aidil Adha (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Hari Kebangsaan"
+    },
+    {
+      "date": "02-24",
+      "name": "Hari Kebangsaan (diperhatikan)"
+    },
+    {
+      "date": "03-11",
+      "name": "Awal Tahun Hijrah",
+      "estimated": true
+    },
+    {
+      "date": "03-12",
+      "name": "Awal Tahun Hijrah (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-20",
+      "name": "Maulidur Rasul",
+      "estimated": true
+    },
+    {
+      "date": "05-21",
+      "name": "Maulidur Rasul (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "05-31",
+      "name": "Hari Angkatan Bersenjata Diraja Brunei"
+    },
+    {
+      "date": "07-15",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei"
+    },
+    {
+      "date": "07-16",
+      "name": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    },
+    {
+      "date": "09-29",
+      "name": "Israk dan Mikraj",
+      "estimated": true
+    },
+    {
+      "date": "11-01",
+      "name": "Hari Pertama Berpuasa",
+      "estimated": true
+    },
+    {
+      "date": "11-17",
+      "name": "Hari Nuzul Al-Quran",
+      "estimated": true
+    },
+    {
+      "date": "12-01",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-02",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-03",
+      "name": "Hari Raya Aidil Fitri",
+      "estimated": true
+    },
+    {
+      "date": "12-04",
+      "name": "Hari Raya Aidil Fitri (diperhatikan)",
+      "estimated": true
+    },
+    {
+      "date": "12-25",
+      "name": "Hari Natal"
+    }
+  ]
+}

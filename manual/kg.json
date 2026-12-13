@@ -1,0 +1,1441 @@
+{
+  "_source": "키르기스스탄. 2015~2020 이슬람 명절 일부는 미확인 추정값. python holidays 0.83 KG(public), 2015~2035. 2026-12-14 생성(make_manual_from_pyholidays.py).",
+  "2015": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "07-17",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "07-18",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "09-23",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2016": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "07-06",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "07-07",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "09-11",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2017": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "06-25",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "06-26",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "09-01",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2018": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "06-15",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "06-16",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-21",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2019": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "06-04",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "06-05",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-11",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2020": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "05-24",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "05-25",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "07-31",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2021": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "05-13",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "05-14",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "07-20",
+      "name": "Kurman Ait"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2022": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-02",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "05-03",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "07-09",
+      "name": "Kurman Ait"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2023": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "04-21",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "04-22",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "06-28",
+      "name": "Kurman Ait"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2024": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "04-10",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "04-11",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "06-16",
+      "name": "Kurman Ait"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2025": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "03-30",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "03-31",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "06-06",
+      "name": "Kurman Ait"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2026": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-20",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "03-21",
+      "name": "Orozo Ait"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "05-27",
+      "name": "Kurman Ait"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2027": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-09",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "03-10",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "05-16",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2028": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "02-26",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-27",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day",
+      "estimated": true
+    },
+    {
+      "date": "05-05",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2029": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-14",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-15",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "04-24",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2030": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-04",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-05",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "04-13",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2031": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "01-24",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "01-25",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-02",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2032": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "01-14",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "01-15",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "03-22",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2033": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-02",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "01-03",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-11",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-23",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "12-24",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2034": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-01",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-12",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "12-13",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ],
+  "2035": [
+    {
+      "date": "01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "01-07",
+      "name": "Christmas Day"
+    },
+    {
+      "date": "02-18",
+      "name": "Kurman Ait",
+      "estimated": true
+    },
+    {
+      "date": "02-23",
+      "name": "Fatherland Defender's Day"
+    },
+    {
+      "date": "03-08",
+      "name": "International Women's Day"
+    },
+    {
+      "date": "03-21",
+      "name": "Nooruz Mairamy"
+    },
+    {
+      "date": "04-07",
+      "name": "Day of the People's April Revolution"
+    },
+    {
+      "date": "05-01",
+      "name": "International Workers' Day"
+    },
+    {
+      "date": "05-05",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "05-09",
+      "name": "Victory Day"
+    },
+    {
+      "date": "08-31",
+      "name": "Independence Day"
+    },
+    {
+      "date": "11-07",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "11-08",
+      "name": "Days of History and Commemoration of Ancestors"
+    },
+    {
+      "date": "12-01",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "12-02",
+      "name": "Orozo Ait",
+      "estimated": true
+    },
+    {
+      "date": "12-31",
+      "name": "New Year's Eve"
+    }
+  ]
+}
