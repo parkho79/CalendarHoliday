@@ -14,6 +14,8 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 MANUAL_DIR = SCRIPT_DIR / 'manual'
 START_YEAR = 2015
 END_YEAR = 2035
+# 이 해까지는 이슬람 명절을 실제 날짜(Google 공휴일 캘린더·Diyanet)와 대조해 FIXES에 반영했다 — 다음 해부터는 추정값
+LAST_CONFIRMED_YEAR = 2026
 
 # 국가별 python holidays 범주 — 기본은 public. cr은 pago no obligatorio 공휴일(8/2·8/31·12/1)도 쉬는 날이라 optional 포함
 CATEGORIES = {
@@ -35,6 +37,32 @@ NOTES = {
     'am': '아르메니아: Nager 날짜가 틀려(부활절 날에 새해 등) python holidays로.',
     'rs': '세르비아: 성토요일·주말 대체(slobodan dan)가 Nager에 없어 python holidays로.',
     'me': '몬테네그로: 주말 대체(neradni dan)가 Nager에 없어 python holidays(public)로. 종교별 휴일(정교회·가톨릭·이슬람·유대교 신자만)은 넣지 않음.',
+    # 2026-12-14 2차(이슬람 명절 국가): 2027~는 python 추정값("estimated": true), 2026 이전 추정값은 FIXES로 실제 날짜(Google 공휴일 캘린더·Diyanet)
+    'pk': '파키스탄: Nager 미지원.',
+    'ng': '나이지리아: Nager에 이슬람 명절 대체·연방 정부 지정일이 없어 python holidays로.',
+    'kz': '카자흐스탄: Nager에 주말 이동(қайта белгіленген демалыс)이 없어 python holidays로.',
+    'uz': '우즈베키스탄: Nager 미지원.',
+    'az': '아제르바이잔: Nager 미지원.',
+    'al': '알바니아: Nager에 바이람이 없어 python holidays로. 2015·2016 바이람은 Diyanet(KMSH) 날짜로 고침.',
+    'ba': '보스니아 헤르체고비나: 국가 공휴일만(엔티티·종교 휴일 제외). Nager에 바이람이 없어 python holidays로.',
+    'mk': '북마케도니아: 전 국민 공휴일만(public, 민족·종교별 휴일 제외).',
+    'ke': '케냐: Nager에 이드·주말 대체가 없어 python holidays로.',
+    'qa': '카타르: Nager 미지원. 주말 금·토.',
+}
+
+# 2026년 이전 python 추정값을 실제 날짜로: (연도, 원래 MM-DD, 바꿀 MM-DD 또는 None=삭제, 이름 또는 None=그대로). 추가는 원래 날짜를 None으로
+FIXES = {
+    # Google 공휴일 캘린더(en.pk)
+    'pk': [('2025', '09-04', '09-06', None), ('2026', '06-24', '06-26', None), ('2026', '08-25', '08-26', None)],
+    # Google(en.ng): 2026 이드 알피트르 3/19·3/20, 이드 엘 카비르 5/27·5/28, 마울루드 8/25
+    'ng': [('2026', '03-21', None, None), ('2026', '03-22', None, None), ('2026', '03-23', None, None), ('2026', '03-24', None, None),
+           ('2026', None, '03-19', 'Id el Fitr Holiday'), ('2026', None, '03-20', 'Id el Fitr'),
+           ('2026', '05-29', '05-27', 'Id el Kabir'), ('2026', '05-28', '05-28', 'Id el Kabir Holiday'), ('2026', '08-26', '08-25', None)],
+    # Diyanet 날짜(터키 데이터와 같음)
+    # 2016 쿠르반은 9/12(월)라 대체일이 없다 — 대체일(9/12)을 먼저 지우고 9/11을 옮긴다
+    'al': [('2015', '09-23', '09-24', None), ('2016', '07-06', '07-05', None), ('2016', '09-12', None, None), ('2016', '09-11', '09-12', None)],
+    # Google(en.ke): 2025 이드는 3/31(월) 하루
+    'ke': [('2025', '03-30', None, None), ('2025', '03-31', '03-31', 'Idd-ul-Fitr')],
 }
 
 
@@ -45,20 +73,58 @@ def main():
     version = holidays.__version__
     for code in sys.argv[1:]:
         cats = CATEGORIES.get(code, ('public',))
-        ref = holidays.country_holidays(code.upper(), years=range(START_YEAR, END_YEAR + 1), categories=cats)
+        cls = holidays.country_holidays(code.upper()).__class__
+        years = range(START_YEAR, END_YEAR + 1)
+        try:
+            # 이슬람 명절이 있는 나라: 추정 표시 없는 이름(ref)과 표시 있는 이름(marked)을 비교해 추정값을 찾는다
+            ref = cls(years=years, categories=cats, islamic_show_estimated=False)
+            marked = cls(years=years, categories=cats)
+        except TypeError:
+            ref = marked = cls(years=years, categories=cats)
         data = {'_source': f'{NOTES[code]} python holidays {version} {code.upper()}({"+".join(cats)}), {START_YEAR}~{END_YEAR}. 2026-12-14 생성(make_manual_from_pyholidays.py).'}
         for year in range(START_YEAR, END_YEAR + 1):
             entries = []
             for d in sorted(x for x in ref if x.year == year):
                 # 같은 날 이름이 여러 개면 python holidays가 "; "로 이어 준다 — 항목을 나눠 생성기 merge_same_date가 "·"로 합치게
+                estimated = marked.get(d) != ref.get(d)
                 for name in ref.get_list(d):
-                    entries.append({'date': d.strftime('%m-%d'), 'name': name})
+                    entry = {'date': d.strftime('%m-%d'), 'name': name}
+                    if estimated:
+                        entry['estimated'] = True
+                    entries.append(entry)
             data[str(year)] = entries
+        apply_fixes(data, FIXES.get(code, []))
+        # 지난해(LAST_CONFIRMED_YEAR 이하)는 FIXES로 실제 날짜를 맞췄으므로 추정 표시를 뗀다
+        for year in range(START_YEAR, LAST_CONFIRMED_YEAR + 1):
+            for e in data[str(year)]:
+                e.pop('estimated', None)
         path = MANUAL_DIR / f'{code}.json'
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2)
             f.write('\n')
         print(f'  ✅ {path.name}: {sum(len(v) for k, v in data.items() if k != "_source")}건')
+
+
+def apply_fixes(a_data, a_fixes):
+    """
+    [FIXES] 를 적용한다: 원래 날짜 항목을 옮기거나(이름도 바꿀 수 있음) 지우고, 원래 날짜가 None 이면 추가한다. 고친 항목은 추정 표시를 뗀다
+    """
+    for year, old, new, name in a_fixes:
+        entries = a_data[year]
+        if old is None:
+            entries.append({'date': new, 'name': name})
+        else:
+            hits = [e for e in entries if e['date'] == old]
+            assert hits, f'{year}-{old} 없음'
+            for e in hits:
+                if new is None:
+                    entries.remove(e)
+                else:
+                    e['date'] = new
+                    if name:
+                        e['name'] = name
+                    e.pop('estimated', None)
+        entries.sort(key=lambda e: e['date'])
 
 
 if __name__ == '__main__':
