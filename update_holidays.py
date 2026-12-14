@@ -441,7 +441,8 @@ def build_google_holidays(calendar_id, api_key):
             start_date = event['start'].get('date')
             if not start_date:
                 continue
-            summary = event.get('summary', '')
+            # Google 태국 캘린더는 "วันรัฐธรรมนูญ" 앞에 보이지 않는 글자(U+200B)를 붙여 준다 — 이름 비교·정정이 어긋나므로 지운다
+            summary = event.get('summary', '').replace('\u200b', '').replace('\ufeff', '').strip()
             year_holidays.append({'date': start_date[5:], 'name': summary})
         holidays_by_year[str(year)] = year_holidays
         time.sleep(0.1)
